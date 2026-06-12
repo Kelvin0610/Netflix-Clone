@@ -1,0 +1,356 @@
+/* importing google fonts */
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* CSS Variables */
+:root{
+    --font-primary: 'Poppins', sans-serif;
+    --font-secondary: 'Martel Sans', sans-serif;
+
+    --color-white: #ffffff;
+    --color-black: #000000;
+    --color-dark-overlay: rgba(0, 0, 0, 0.65);
+    --color-light-bg: rgba(0, 0, 0, 0.5);
+    --color-divider: #333;
+    --color-box: #2d2d2d;
+    --color-box-hover: #414141;
+    --color-red: red;
+    --color-border: rgba(255, 255, 255, 0.4);
+
+    --font-xs: 0.875rem;
+    --font-sm: 1rem;
+    --font-md: 1.2rem;
+    --font-lg: 1.5rem;
+    --font-xl: 2.5rem;
+    --font-xxl: 3rem;
+
+    --padding-section: 60px 5%;
+    --padding-btn: 8px 16px;
+    --padding-btn-lg: 12px 24px;
+    --border-radius: 4px;
+}
+/* universal styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font-primary);
+}
+
+body {
+    background-color: var(--color-black);
+    color: var(--color-white);
+}
+
+/* header */
+.header{
+    height: 90vh;
+    background-image: url(/bg.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    position: relative;
+    flex-direction: column;
+
+}
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--color-dark-overlay);
+    z-index: 1;
+}
+.navbar{
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    
+}
+.navbar-logo{
+    width: 130px;
+}
+
+.navbar-action {
+    display: flex;
+    gap: 10px;
+}
+
+.btn{
+    padding: var(--padding-btn);
+    font-size: var(--font-xs);
+    border-radius: var(--border-radius);
+    background-color: transparent;
+    color: var(--color-white);
+    cursor: pointer;
+    border: 1px solid var(--color-white);
+}
+
+.btn-signin{
+    background-color: var(--color-red);
+    color: var(--color-white);
+    border: none;
+    font-weight: 500;
+}
+.btn-signin:hover{
+    background-color: transparent;
+    color: var(--color-white);
+    border: 1px solid var(--color-white);
+}
+.hero{
+    position: relative;
+    z-index: 2;
+    /* justify-content: center; */
+    text-align: center;
+    gap: 10px;
+    padding: 0 20px 60px;
+    margin-top: auto;
+}
+.hero-title{
+    font-family: var(--font-secondary);
+    font-size: var(--font-xxl);
+    font-weight: 700;
+}
+
+.hero-subtitle{
+    font-size: var(--font-lg);
+    margin-top: 1rem;
+
+}
+
+.hero-description{
+    font-size: var(--font-md);
+    margin-top: 1rem;
+}
+
+.hero-form{
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+.hero-input{
+    padding : 12px;
+    width: 100%;
+    max-width: 400px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius);
+    background-color: rgba(255, 255, 255, 0.1);
+}
+.btn.btn-getstarted{
+    background-color: var(--color-red);
+    color: var(--color-white);
+    border: none;
+    font-weight: 500;
+    padding: var(--padding-btn-lg);
+    width: 100%;
+    max-width: 400px;
+}
+
+/* divider css */
+.divider{
+    height: 7px;
+    background-color: var(--color-divider);
+    width: 100%;
+}
+
+/* features section
+.feature{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--padding-section);
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.feature-text{
+    flex: 1;
+    min-width: 250px;
+}
+
+.feature-text h1{
+    font-size: var(--font-xl);
+    margin-bottom: 1rem;
+}
+
+.feature p{
+    font-size: var(--font-md);
+    line-height: 1;
+}
+.feature-media{
+    flex: 1;
+    position: relative;
+    min-width: 250px;
+    padding: 20px;
+}
+
+.feature-media img{
+    width: 50%;
+    height: auto;
+    z-index: 1;
+}
+
+.feature-media video{
+    position: absolute;
+    top: 21.6%;
+    left: 7.2%;
+    width: 36%;
+    z-index: 0;
+}
+
+.reverse{
+    flex-direction: row-reverse;
+} */
+
+
+
+
+/* Feature Section */
+.feature{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--padding-section);
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.feature-text{
+    flex: 1;
+    min-width: 300px;
+}
+
+.feature-text h1{
+    font-size: var(--font-xl);
+    margin-bottom: 1rem;
+}
+
+.feature p{
+    font-size: var(--font-md);
+    line-height: 1.5;
+}
+
+.feature-media{
+    flex: 1;
+    position: relative;
+    min-width: 300px;
+}
+
+.feature-media img{
+    width: 100%;
+    height: auto;
+    z-index: 1;
+}
+
+.feature-media video{
+    position: absolute;
+    top: 20%;
+    left: 13%;
+    width: 75%;
+    z-index: 0;
+}
+
+.reverse{
+    flex-direction: row-reverse;
+}
+
+.faq-section{
+    background-color: var(--color-black);
+    color: var(--color-white);
+    padding: var(--padding-section);
+    text-align: center;
+}
+
+.faq-section h2{
+    font-size: var(--font-xl);
+    margin-bottom: 30px;
+}
+
+.faq-box{
+    background-color: var(--color-box);
+    margin: 10px auto;
+    max-width: 800px;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: var(--font-md);
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.faq-box:hover{
+    background-color: var(--color-box-hover);
+}
+
+.faq-box svg{
+    filter: invert(1);
+}
+
+/* Footer */
+.footer{
+    padding: var(--padding-section);
+    background-color: var(--color-black);
+    color: var(--color-white);
+}
+
+.footer-contact{
+    margin-bottom: 30px;
+    font-size: var(--font-sm);
+
+}
+
+.footer-links{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 30px;
+}
+
+.footer-column{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.footer a{
+    color: var(--color-white);
+    text-decoration: none;
+    font-size: var(--font-xs);
+}
+
+.footer a:hover{
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width:768px){
+    .hero-title{
+        font-size: var(--font-lg);
+    }
+
+    .hero-subtitle, .hero-desc{
+        font-size: var(--font-sm);
+    }
+
+    .btn-get-started{
+        font-size: var(--font-sm);
+        padding: 10px 20px;
+    }
+
+    .feature{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .feature-media video{
+        position: absolute;
+        top: 15%;
+        left: 12%;
+        width: 75%;
+    }
+}
